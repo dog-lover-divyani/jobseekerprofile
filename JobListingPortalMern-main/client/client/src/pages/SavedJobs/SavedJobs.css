@@ -1,0 +1,49 @@
+.saved-jobs-page {
+  background: var(--bg-light);
+}
+
+.saved-jobs-header {
+  margin-bottom: 2rem;
+}
+
+.saved-jobs-count {
+  margin-bottom: 1.5rem;
+  color: var(--text-muted);
+  font-size: 0.9375rem;
+}
+
+.jobs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 1.5rem;
+}
+
+.dashboard-error {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  background: var(--error-light);
+  color: var(--error);
+  border-radius: var(--radius);
+  margin-bottom: 1.5rem;
+}
+
+.dashboard-error p {
+  margin: 0;
+  flex: 1;
+}
+
+@media (max-width: 1024px) {
+  .jobs-grid {
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1.25rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .jobs-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+}

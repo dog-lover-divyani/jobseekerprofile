@@ -1,0 +1,250 @@
+.company-profile-page {
+  background: var(--bg-body);
+}
+
+.company-header {
+  background: var(--bg-card);
+  border-radius: var(--radius-lg);
+  padding: var(--space-10);
+  margin-bottom: var(--space-8);
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border);
+  position: relative;
+  overflow: hidden;
+}
+
+.company-header::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 5px;
+  background: var(--primary-gradient);
+}
+
+.company-info {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.company-logo {
+  width: 120px;
+  height: 120px;
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: var(--bg-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border: 2px solid var(--border);
+}
+
+.company-logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.company-name {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 0.75rem;
+}
+
+.company-tagline {
+  font-size: 1.125rem;
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.company-details {
+  margin-bottom: 3rem;
+}
+
+.company-details-card {
+  padding: 2rem;
+}
+
+.company-details-card h2 {
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: var(--text-dark);
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid var(--border);
+}
+
+.company-bio {
+  color: var(--text-dark);
+  line-height: 1.8;
+  font-size: 1.0625rem;
+  margin-bottom: 2rem;
+  white-space: pre-wrap;
+}
+
+.company-benefits-block {
+  margin-top: var(--space-6);
+  padding: var(--space-5);
+  background: var(--accent-soft);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--primary-light);
+}
+
+.company-benefits-block h3 {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: var(--space-4);
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.company-benefits-block h3::before {
+  content: '✨';
+  font-size: 1.25rem;
+}
+
+.company-benefits-block ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: var(--space-3);
+}
+
+.company-benefits-block li {
+  padding: var(--space-2) var(--space-3);
+  font-size: 0.9375rem;
+  color: var(--text-primary);
+  padding-left: var(--space-6);
+  position: relative;
+  background: white;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  transition: all var(--transition-base);
+}
+
+.company-benefits-block li:hover {
+  border-color: var(--primary);
+  transform: translateX(4px);
+  box-shadow: var(--shadow-sm);
+}
+
+.company-benefits-block li::before {
+  content: '✓';
+  position: absolute;
+  left: var(--space-3);
+  color: var(--success);
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+.company-info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border);
+}
+
+.company-info-grid > div {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.info-label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.info-value {
+  font-size: 1rem;
+  color: var(--text-dark);
+  font-weight: 500;
+}
+
+.info-value a {
+  color: var(--primary);
+  text-decoration: none;
+}
+
+.info-value a:hover {
+  text-decoration: underline;
+}
+
+.company-jobs {
+  margin-top: 3rem;
+}
+
+.company-jobs .section-title {
+  margin-bottom: 1.5rem;
+}
+
+.jobs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 1.5rem;
+}
+
+@media (max-width: 1024px) {
+  .company-header {
+    padding: var(--space-8);
+  }
+
+  .company-benefits-block ul {
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .company-header {
+    padding: var(--space-6);
+  }
+
+  .company-info {
+    flex-direction: column;
+    text-align: center;
+    gap: var(--space-4);
+  }
+
+  .company-logo {
+    width: 100px;
+    height: 100px;
+  }
+
+  .company-name {
+    font-size: 1.75rem;
+  }
+
+  .company-info-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .company-benefits-block ul {
+    grid-template-columns: 1fr;
+  }
+
+  .jobs-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .company-header {
+    padding: var(--space-5);
+  }
+
+  .company-name {
+    font-size: 1.5rem;
+  }
+}
